@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Surprise </title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div id="hearts"></div>
+
+<!-- Welcome -->
+
+<section class="page active" id="welcome">
+
+    <h1>Happy Birthday Miss</h1>
+
+    <h2>To  Fav</h2>
+
+    <p>
+        I made something special just for you...
+    </p>
+
+    <button onclick="showPage('agree')">
+        Open Surprise 🎁
+    </button>
+
+</section>
+
+<!-- Agree -->
+
+<section class="page" id="agree">
+
+<h1>Before You Continue 💖</h1>
+
+<div class="card">
+
+<label><input type="checkbox" id="check">
+I promise to smile 😊</label>
+
+<label><input type="checkbox">
+I won't skip anything ❤️</label>
+
+<label><input type="checkbox">
+I'll enjoy every memory ✨</label>
+
+</div>
+
+<button onclick="agree()">
+I Agree ❤️
+</button>
+
+</section>
+
+<!-- Memory -->
+
+<section class="page" id="memory">
+
+<h1>Our Memories 📸</h1>
+
+<img id="photo" src="photo1.jpeg">
+
+<h3 id="caption">
+First One 🤌
+</h3>
+
+<button onclick="nextMemory()">
+Next ➜
+</button>
+
+</section>
+
+<!-- Quotes -->
+
+<section class="page" id="quotes">
+
+<h1>For Birthday girl💖</h1>
+
+<div id="quoteBox">
+Every memory with you is 👻🤌💖😎.
+</div>
+
+<button onclick="nextQuote()">
+Next  👻
+</button>
+
+</section>
+
+<!-- Letter -->
+
+<section class="page" id="letter">
+
+<h1>💌</h1>
+
+<div id="typing"></div>
+
+<button onclick="showPage('gift')">
+Continue 🎁
+</button>
+
+</section>
+
+<!-- Gift -->
+
+<section class="page" id="gift">
+
+<h1>🎁</h1>
+
+<div class="gift" onclick="openGift()">
+
+🎁
+
+</div>
+
+<p>Tap the Gift</p>
+
+</section>
+
+<!-- Cake -->
+
+<section class="page" id="cake">
+
+<h1>🎂</h1>
+
+<h2>Happy Birthday Miss🥳</h2>
+
+<button onclick="celebrate()">
+
+Cut the cake 🔪🎂
+
+</button>
+
+</section>
+
+<!-- Celebration -->
+
+<section class="page" id="final">
+
+<h1>🎉Happy Birthday Again Miss 🎉</h1>
+
+<h2>May Lord Shiva fill your special day with peace, strength, and joy🕉️</h2>
+
+<div id="confetti"></div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
